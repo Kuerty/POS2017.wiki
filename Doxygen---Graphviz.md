@@ -25,3 +25,9 @@
 * Teraz musze ogarnąć jak pisać komentarze aby można to było zobaczyć w doxygenie
 * Jak coś ogarne pojawi sie update albo następny poradnik.
 * Film z którego korzystałem : https://www.youtube.com/watch?v=mgVgZjaeNkw
+
+
+*polecam też to: http://info.wsisiz.edu.pl/~sulewskp/doxygen/generowanie.html
+https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdbrief
+https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html
+/idzik
