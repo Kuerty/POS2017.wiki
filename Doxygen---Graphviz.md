@@ -24,4 +24,4 @@ Graphviz - jak sama nazwa wskazuje przydatny programik do tworzenia grafów w do
 * Nie przestraszcie się pustej pierwszej strony - trzeba wejść w klasy bądź pliki
 * Teraz musze ogarnąć jak pisać komentarze aby można to było zobaczyć w doxygenie
 * Jak coś ogarne pojawi sie update albo następny poradnik.
-** Film z którego korzystałem : https://www.youtube.com/watch?v=mgVgZjaeNkw
+** Film z którego korzystałem : https://www.youtube.com/watch?v=mgVgZjaeNkw**
