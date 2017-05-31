@@ -1,5 +1,5 @@
 **Poradnik jak zainstalować doxygena oraz graphviz.**
-Graphviz - jak sama nazwa wskazuje przydatny programik do tworzenia grafów w dokumentacji.
+* Graphviz - jak sama nazwa wskazuje przydatny programik do tworzenia grafów w dokumentacji.
 * Wchodzimy na strone www.doxygen.org zakładka Downloads i ściągamy plik pod Windowsa: doxygen-1.8.13-setup.exe1
 * Następnie wchodzimy na strone www.graphviz.org zakładka Downloads klikamy agree i wybieramy wersje pod windowsa : Stable and development Windows Install packages, ściągamy graphviz-2.38.zip i rozpakowujemy go w wybranym folderze.
 * Instalujemy doxygena
@@ -24,4 +24,4 @@ Graphviz - jak sama nazwa wskazuje przydatny programik do tworzenia grafów w do
 * Nie przestraszcie się pustej pierwszej strony - trzeba wejść w klasy bądź pliki
 * Teraz musze ogarnąć jak pisać komentarze aby można to było zobaczyć w doxygenie
 * Jak coś ogarne pojawi sie update albo następny poradnik.
-** Film z którego korzystałem : https://www.youtube.com/watch?v=mgVgZjaeNkw**
+* Film z którego korzystałem : https://www.youtube.com/watch?v=mgVgZjaeNkw
